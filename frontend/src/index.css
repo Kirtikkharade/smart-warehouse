@@ -1,0 +1,39 @@
+:root {
+  --bg: #12161c;
+  --bg-panel: #181d25;
+  --bg-panel-raised: #1f252f;
+  --line: #2a313d;
+  --text-primary: #e8ebef;
+  --text-secondary: #8b94a3;
+  --amber: #f5a524;
+  --amber-dim: #7a5615;
+  --green: #3ddc8c;
+  --red: #e5484d;
+  --red-bg: rgba(229, 72, 77, 0.12);
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber-dim);
+  color: var(--text-primary);
+}
